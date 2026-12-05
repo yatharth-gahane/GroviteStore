@@ -33,12 +33,14 @@
             }
             .search{
                 align-items: center;
+                border-radius: 50px;
+                padding: 10px;
             }
             button{
                 padding:10px;
                 border-radius: 25px;
                 background-color: green;
-                
+                box-shadow: none;
             }
             .clicker{
                 font-family: monospace;
@@ -46,28 +48,44 @@
                 font-weight: bold;
                 text-decoration: none;
             }
+
+            #search{
+                margin-left: 40px;
+            }
         </style>
         <script>
             function search(){
-                document.getElementById();
+                const key1;
+                key1 = document.getElementById(search).value;
+                const arr = ["NambiPlay", "Zyronis", "Game.html", "ISMP", "TucTacToo", "EVM", "Slither"];
+                function display(id){
+                    for(let i=0;i<=6;i++){
+                        if(i !==)
+                    }
+                }
+                for(let i=0; i<=6; i++ ){
+                    if(key1 === arr[i])
+                    display(i);
+                }
+            
             }
         </script>
     </head>
     <body>
         <h1 style="font-family: Garamond" align="middle">Grovite Softstore</h1>
-        <h3 style="font-family: Verdana" align="middle">Get goAted programs, softwares for free</h3>
+        <h3 style="font-family: Verdana" align="middle">download goAted apps, here, for free!!!</h3>
         <br>
-        <input class="search" id="search" type="text" placeholder="Search programs"> <button>Search</button>
+        <div id="search"><input class="search" id="search" type="text" placeholder="Search programs"><button>Search</button></div>
             <table colspan="4">
                 <tr>
-                    <td>
-                        <h2>Nambiplay</h2>
+                    <td id="Nambiplay">
+                        <h2>nambiplay</h2>
                         <img src="NambiPlay.png" width="200">
                         <br>
                         <h4>Publisher: Aditya Nambiar (IIT Ropar)</h4>
                         <button><a class="clicker" href="https://drive.google.com/drive/folders/1WfpqFm7G7HZL-_irjHzddQGsPNZVLEQ8?usp=drive_link">INSTALL</a></button>
                         <button><a class="clicker" href="https://docs.google.com/forms/d/e/1FAIpQLSeMOe89BgWkYXvyda230ge1Dzns07t-ypPnS_8IXJEKjPY4ZA/viewform?usp=sharing&ouid=110384787538078933741" >REVIEW</a></td></button>
-                    <td>
+                    <td id="zyronis">
                         <h2>Zyronis</h2>
                         <img src="zyronis.png" width="200">
                         <br>
@@ -77,7 +95,7 @@
                     </td>
                     <br>
                     <br>
-                    <td>
+                    <td id="gamehtml">
                         <h2>Game.html</h2>
                         <img src="gamehtml.png" width="200">
                         <br>
@@ -85,7 +103,7 @@
                         <button><a class="clicker" href="https://drive.google.com/drive/folders/1YhcqV7VKlqETwRu738dWe9aB551QVh8x?usp=sharing">INSTALL</a></button>
                         <button><a class="clicker" href="https://docs.google.com/forms/d/e/1FAIpQLSeMOe89BgWkYXvyda230ge1Dzns07t-ypPnS_8IXJEKjPY4ZA/viewform?usp=sharing&ouid=110384787538078933741" >REVIEW</a></button>
                     </td>
-                    <td>
+                    <td id="ismp">
                         <h2>ISMP</h2>
                         <img src="ismp.jpeg" width="200">
                         <br>
@@ -97,7 +115,7 @@
                     <br>
                 </tr>
                 <tr>
-                    <td>
+                    <td id="tuctactoo">
                         <h2>TucTacToo</h2>
                         <img src="ttt.png" width="200">
                         <br>
@@ -105,7 +123,7 @@
                         <button><a class="clicker" href="https://drive.google.com/drive/folders/19EznrApW6vMjjFA3ltVfVDUbdxe7l04b?usp=sharing">INSTALL</a></button>
                         <button><a class="clicker" href="https://docs.google.com/forms/d/e/1FAIpQLSeMOe89BgWkYXvyda230ge1Dzns07t-ypPnS_8IXJEKjPY4ZA/viewform?usp=sharing&ouid=110384787538078933741" >REVIEW</a></button>
                     </td>
-                    <td>
+                    <td id="evm">
                         <h2>EVM</h2>
                         <img src="evm.png" width="200">
                         <br>
@@ -115,7 +133,7 @@
                     </td>
                     <br>
                     <br>
-                    <td>
+                    <td id="slither">
                         <h2>Slither</h2>
                         <img src="slither.png" width="200">
                         <br>
@@ -125,5 +143,9 @@
                     </td>
                 </tr>
             </table>
+            <div id="search-result" class="res">
+
+
+            </div>
     </body>
 </html>
